@@ -1,6 +1,6 @@
 # Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models
 
-**[Project page](https://robot-learning-failure-analysis.therarelab.com/) ·  [Paper (PDF)](https://robot-learning-failure-analysis.therarelab.com/paper.pdf) · [Video](https://robot-learning-failure-analysis.therarelab.com/assets/study-video.mp4) ·  [Hugging Face collection (Dataset, Models and others)](https://huggingface.co/collections/therarelab/collaboration-failures-hri-2027-6b171997607c3c0b24aa9fb2) · [Failure codebook](https://huggingface.co/spaces/therarelab/hrc-failures) ·
+**[Project page](https://robot-learning-failure-analysis.therarelab.com/) ·  [Paper (arXiv)](https://arxiv.org/abs/2612.19197) · [Video](https://robot-learning-failure-analysis.therarelab.com/assets/study-video.mp4) ·  [Hugging Face collection (Dataset, Models and others)](https://huggingface.co/collections/therarelab/collaboration-failures-hri-2027-6b171997607c3c0b24aa9fb2) · [Failure codebook](https://huggingface.co/spaces/therarelab/hrc-failures) ·
 [OSF](https://osf.io/p3fqs/overview?view_only=9ffafe956690404d994a7ead19c62573)**
 
 This repository contains the data-processing scripts, human failure annotations and ratings, inter-rater reliability analysis, JASP files for hypothesis testing, and figure scripts for our HRI 2027 paper. The datasets, policy checkpoints, study videos and interactive tools to explore the study are on [Hugging Face Collection](https://huggingface.co/collections/therarelab/collaboration-failures-hri-2027-6b171997607c3c0b24aa9fb2).
@@ -88,18 +88,14 @@ Load a checkpoint in LeRobot with `--policy.path=therarelab/act_medication_kitti
 ## Citation
 
 ```bibtex
-@inproceedings{ergogo2027hrc,
-  title     = {{Human-Robot Collaboration Performance and Failure Taxonomy
-               in Generative Visuomotor Models}},
-  author    = {Ergogo, Amanuel and Henderson, Grant and
-               Osorio Vela, Miguel Mateo and Mudaliar, Vidhi
-               and Han, Zhao},
-  booktitle = {Proceedings of the 22nd ACM/IEEE International
-               Conference on Human-Robot Interaction (HRI '27)},
-  year      = {2027},
-  location  = {Santa Clara, CA, USA},
-  address   = {New York, NY, USA},
-  numpages  = {10},
-  publisher = {Association for Computing Machinery}
+@misc{ergogo2026humanrobot,
+  title={Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models},
+  author={Amanuel Ergogo and Grant Henderson and Miguel Mateo Osorio Vela and Vidhi Mudaliar and Zhao Han},
+  year={2026},
+  eprint={2612.19197},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  note={Accepted at ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027)},
+  url={https://arxiv.org/abs/2612.19197}
 }
 ```
